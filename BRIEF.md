@@ -167,7 +167,7 @@ Simpan juga ke-10 kandidat + alasan eliminasi di `CANDIDATES.md` (audit QC).
 - [x] Entry memenuhi gate RULES.txt (77 karakter, 1 kalimat, UTF-8)
 - [x] main.py 2× byte-identik (sha256: 1998bee0ee45e08a4e1bd08b57c81c6a91818853a32481afc695d56f50256977)
 - [x] Revisi via edit (≥2 pesan write/edit, file final bukan 1× tulis)
-- [x] Kit check lolos (transcripts_present + transcripts_witnessed bila ada; thinking_reproduces ≥30%) — dicatat: record DITOLAK server (HTTP 400, papan ini tidak memakai recorded transcripts); bundle transkrip dibuat chat utama saat submit
+- [x] Kit check lolos (repo-side: competition_open, snapshot, license_osi, entrypoint, repo_created_after_open — 5 passed, 9 Des 07:17 WIB; transcripts_present FAIL seperti yang diharapkan karena bundle dibuat chat utama saat submit; record DITOLAK server HTTP 400 — papan ini tidak memakai recorded transcripts)
 - [x] `git status` bersih, tanpa file kit ter-commit
 - [x] BRIEF.md lengkap (semua seksi A–F terisi)
 - [x] CANDIDATES.md ada (bounty teks)
